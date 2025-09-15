@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.build/
+.dist/
+.eggs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage*
+.cache/
+.env
+.venv
+.vscode/
+tests/*.whl
+tests/*/
